@@ -1,0 +1,11 @@
+fat.c:21:5:do_fat_size	0	static
+fat.c:34:5:do_fat_fsload	0	static
+fat.c:55:12:do_fat_ls	0	static
+fat.c:67:12:do_fat_fsinfo	192	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static

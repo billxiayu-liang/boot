@@ -1,0 +1,1 @@
+cmd_fs/built-in.o :=  /home/bill/PERFORCE/H136_SDK/out/toolchain/riscv64-linux-x86_64-20200528/bin/riscv64-unknown-linux-gnu-ld.bfd   -m elf64lriscv   -r -o fs/built-in.o fs/fs.o fs/fat/built-in.o fs/fs_internal.o 

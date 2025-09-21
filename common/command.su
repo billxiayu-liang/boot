@@ -1,0 +1,16 @@
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+command.c:87:12:find_cmd_tbl	64	static
+command.c:121:12:find_cmd	0	static
+command.c:128:5:cmd_usage	16	static
+command.c:23:5:_do_help	112	dynamic
+command.c:148:5:var_complete	0	static
+command.c:324:5:cmd_auto_complete	1120	static
+command.c:415:5:cmd_get_data_size	32	static
+command.c:507:20:cmd_process	64	static
+command.c:565:5:cmd_process_error	16	static

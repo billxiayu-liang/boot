@@ -1,0 +1,16 @@
+cmd_sunxi_bmp.c:52:12:do_sunxi_bmp_info	192	static
+cmd_sunxi_bmp.c:411:12:fat_read_file_ex.constprop	208	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+cmd_sunxi_bmp.c:156:5:show_bmp_on_fb	112	static
+cmd_sunxi_bmp.c:105:12:do_sunxi_bmp_display	192	static
+cmd_sunxi_bmp.c:290:5:sunxi_bmp_display	240	static
+cmd_sunxi_bmp.c:543:5:do_sunxi_logo	0	static
+cmd_sunxi_bmp.c:376:5:sunxi_bmp_dipslay_screen	0	static
+cmd_sunxi_bmp.c:510:5:sunxi_advert_display	560	static
+cmd_sunxi_bmp.c:527:5:sunxi_bmp_decode_from_compress	32	static

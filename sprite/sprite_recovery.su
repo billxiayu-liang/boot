@@ -1,0 +1,10 @@
+sprite_recovery.c:106:12:sprite_erase_partition_by_name	48	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+sprite_recovery.c:168:5:sprite_erase_for_androidrecovery	16	static
+sprite_recovery.c:219:5:sprite_form_sysrecovery	64	static

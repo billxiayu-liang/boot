@@ -1,0 +1,2 @@
+jidctflt.c:101:29:descale_and_clamp.constprop	0	static
+jidctflt.c:122:6:tinyjpeg_idct_float	416	static

@@ -1,0 +1,9 @@
+.sun251iw1p1-soc-system.dtb.pre.o: \
+ arch/riscv/dts/.sun251iw1p1-soc-system.dtb.pre.tmp \
+ include/linux/kconfig.h include/generated/autoconf.h \
+ include/dt-bindings/gpio/gpio.h arch/riscv/dts/sun251iw1p1-clk.dtsi \
+ include/dt-bindings/thermal/thermal.h \
+ include/dt-bindings/display/lcd_command.h \
+ include/dt-bindings/interrupt-controller/arm-gic.h \
+ include/dt-bindings/interrupt-controller/irq.h \
+ arch/riscv/dts/.board-uboot.dts

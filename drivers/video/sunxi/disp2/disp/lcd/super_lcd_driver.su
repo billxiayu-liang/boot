@@ -1,0 +1,17 @@
+super_lcd_driver.c:268:12:lcd_user_defined_func	0	static
+super_lcd_driver.c:261:12:lcd_close_flow	16	static
+super_lcd_driver.c:255:12:lcd_open_flow	16	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+super_lcd_driver.c:23:5:get_node_by_name	80	static
+super_lcd_driver.c:72:13:lcd_cfg_panel_info	336	static
+super_lcd_driver.c:123:15:get_func_pointer	0	static
+super_lcd_driver.c:140:6:handle_data	48	static
+super_lcd_driver.c:201:6:exec_command	208	static
+super_lcd_driver.c:246:13:lcd_close_command	80	static
+super_lcd_driver.c:236:13:lcd_open_command	80	static

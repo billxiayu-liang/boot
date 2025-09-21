@@ -1,0 +1,1 @@
+cmd_board/sunxi/homlet/built-in.o :=  /home/bill/PERFORCE/H136_SDK/out/toolchain/riscv64-linux-x86_64-20200528/bin/riscv64-unknown-linux-gnu-ld.bfd   -m elf64lriscv   -r -o board/sunxi/homlet/built-in.o board/sunxi/homlet/sunxi_box_standby_ng.o board/sunxi/homlet/sunxi_hdcp_key.o 

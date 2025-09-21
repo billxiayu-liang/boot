@@ -1,0 +1,15 @@
+part_dos.c:66:12:test_block_type	16	static
+part_dos.c:124:13:print_partition_extended	128	dynamic
+part_dos.c:295:6:part_print_dos	16	static
+part_dos.c:93:12:part_test_dos	608	static
+part_dos.c:195:12:part_get_info_extended	128	dynamic
+part_dos.c:301:5:part_get_info_dos	0	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+part_dos.c:307:5:is_valid_dos_buf	16	static
+part_dos.c:312:5:write_mbr_partition	48	static

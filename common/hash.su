@@ -1,0 +1,15 @@
+hash.c:107:12:hash_finish_crc32	16	static
+hash.c:100:12:hash_update_crc32	16	static
+hash.c:88:12:hash_init_crc32	32	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+hash.c:185:5:hash_lookup_algo	32	static
+hash.c:200:5:hash_progressive_lookup_algo	32	static
+hash.c:219:5:hash_parse_string	64	static
+hash.c:239:5:hash_block	64	static
+hash.c:383:5:hash_command	48	static

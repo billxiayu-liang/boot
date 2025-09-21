@@ -1,0 +1,1 @@
+cmd_drivers/video/sunxi/ksc/sunxi_ksc.o := /home/bill/PERFORCE/H136_SDK/out/toolchain/riscv64-linux-x86_64-20200528/bin/riscv64-unknown-linux-gnu-ld.bfd   -m elf64lriscv   -r -o drivers/video/sunxi/ksc/sunxi_ksc.o drivers/video/sunxi/ksc/ksc_drv.o drivers/video/sunxi/ksc/ksc.o drivers/video/sunxi/ksc/ksc_mem.o drivers/video/sunxi/ksc/ksc_reg/ksc110/ksc_reg.o 

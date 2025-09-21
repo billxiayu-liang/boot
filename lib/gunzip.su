@@ -1,0 +1,16 @@
+gunzip.c:27:7:gzalloc	0	static
+gunzip.c:39:6:gzfree	0	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+gunzip.c:44:5:gzip_parse_header	16	static
+gunzip.c:84:6:gzwrite_progress_init	0	static
+gunzip.c:90:6:gzwrite_progress	0	static
+gunzip.c:99:6:gzwrite_progress_finish	0	static
+gunzip.c:116:5:gzwrite	272	static
+gunzip.c:275:5:zunzip	208	static
+gunzip.c:72:5:gunzip	48	static

@@ -1,0 +1,13 @@
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+board.c:40:6:s_init	16	static
+board.c:64:10:sunxi_get_boot_device	16	static
+board.c:104:13:aw_wdt_reset_cpu	0	static
+board.c:113:6:reset_cpu	0	static
+board.c:157:7:board_fdt_blob_setup	16	static
+board.c:169:6:enable_caches	0	static

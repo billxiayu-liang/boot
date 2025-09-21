@@ -1,0 +1,4 @@
+tcon_feat.c:71:5:de_feat_get_num_devices	0	static
+tcon_feat.c:77:5:de_feat_get_num_dsi	0	static
+tcon_feat.c:82:5:de_feat_is_supported_output_types	0	static
+tcon_feat.c:88:5:is_tcon_support_output_types	0	static

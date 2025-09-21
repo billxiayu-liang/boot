@@ -1,0 +1,1 @@
+cmd_drivers/dma/built-in.o :=  /home/bill/PERFORCE/H136_SDK/out/toolchain/riscv64-linux-x86_64-20200528/bin/riscv64-unknown-linux-gnu-ld.bfd   -m elf64lriscv   -r -o drivers/dma/built-in.o drivers/dma/sunxi_dma.o 

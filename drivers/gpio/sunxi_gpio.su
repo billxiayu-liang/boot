@@ -1,0 +1,16 @@
+sunxi_gpio.c:33:12:sunxi_gpio_output	0	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+sunxi_gpio.c:116:5:gpio_request	0	static
+sunxi_gpio.c:121:5:gpio_free	0	static
+sunxi_gpio.c:126:5:gpio_direction_input	16	static
+sunxi_gpio.c:133:5:gpio_direction_output	32	static
+sunxi_gpio.c:140:5:gpio_get_value	0	static
+sunxi_gpio.c:145:5:gpio_set_value	0	static
+sunxi_gpio.c:150:5:sunxi_name_to_gpio	48	static
+sunxi_gpio.c:174:5:sunxi_name_to_gpio_bank	0	static

@@ -1,0 +1,10 @@
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+sunxi_serial.c:19:5:get_serial_num_from_file	224	static
+sunxi_serial.c:54:5:get_serial_num_from_chipid	16	static
+sunxi_serial.c:84:5:sunxi_set_serial_num	16	static

@@ -1,0 +1,9 @@
+sunxi_burn.c:121:5:do_read_from_boot	4144	static
+sunxi_burn.c:24:5:do_burn_from_boot	48	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static

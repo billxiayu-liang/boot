@@ -1,0 +1,13 @@
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+sprite_cartoon.c:50:5:sprite_cartoon_screen_set	32	static
+sprite_cartoon.c:132:5:sprite_cartoon_test	48	static
+sprite_cartoon.c:304:5:do_sunxi_screen_char	16	static
+sprite_cartoon.c:213:6:sprite_cartoon_create	48	static
+sprite_cartoon.c:265:5:sprite_cartoon_upgrade	16	static
+sprite_cartoon.c:296:5:sprite_cartoon_destroy	16	static

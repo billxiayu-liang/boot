@@ -1,0 +1,16 @@
+usb_hub.c:106:12:usb_set_port_feature	32	static
+usb_hub.c:99:12:usb_clear_port_feature	32	static
+usb_hub.c:87:12:usb_get_hub_descriptor	32	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+usb_hub.c:57:13:usb_hub_reset_devices	0	static
+usb_hub.c:120:5:usb_get_port_status	32	static
+usb_hub.c:220:6:usb_hub_reset	0	static
+usb_hub.c:346:5:usb_hub_port_connect_change	336	static
+usb_hub.c:621:12:usb_hub_configure	832	static
+usb_hub.c:926:5:usb_hub_probe	0	static

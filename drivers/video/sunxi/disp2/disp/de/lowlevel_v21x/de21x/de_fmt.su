@@ -1,0 +1,13 @@
+de_fmt.c:42:13:fmt_set_block_dirty	0	static
+de_fmt.c:48:13:fmt_set_rcq_head_dirty	0	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+de_fmt.c:58:5:de_fmt_set_para	48	static
+de_fmt.c:121:5:de_fmt_init	64	static
+de_fmt.c:161:5:de_fmt_exit	16	static
+de_fmt.c:174:5:de_fmt_get_reg_blocks	48	static

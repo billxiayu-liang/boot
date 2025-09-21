@@ -1,0 +1,15 @@
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+eth_common.c:15:5:eth_env_get_enetaddr_by_index	64	static
+eth_common.c:23:5:eth_env_set_enetaddr_by_index	64	static
+eth_common.c:31:6:eth_common_init	0	static
+eth_common.c:43:5:eth_mac_skip	32	static
+eth_common.c:136:13:eth_get_name	0	static
+eth_common.c:53:6:eth_current_changed	16	static
+eth_common.c:80:6:eth_try_another	32	static
+eth_common.c:107:6:eth_set_current	32	static

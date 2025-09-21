@@ -1,0 +1,16 @@
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+cache.c:13:6:flush_dcache_all	0	static
+cache.c:18:6:flush_dcache_range	0	static
+cache.c:26:6:invalidate_dcache_range	0	static
+cache.c:37:6:icache_enable	0	static
+cache.c:42:6:icache_disable	0	static
+cache.c:47:6:dcache_enable	0	static
+cache.c:52:6:dcache_disable	0	static
+cache.c:57:5:icache_status	0	static
+cache.c:64:5:dcache_status	0	static

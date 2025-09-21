@@ -1,0 +1,14 @@
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+usbc_phy.c:50:7:usbc_new_phyx_tp_read	0	static
+usbc_phy.c:76:5:usbc_new_phyx_tp_write	0	static
+usbc_phy.c:300:6:USBC_PHY_SetCommonConfig	0	static
+usbc_phy.c:323:6:USBC_PHY_SetPrivateConfig	0	static
+usbc_phy.c:359:7:USBC_PHY_GetCommonConfig	0	static
+usbc_phy.c:428:6:USBC_phy_Standby	0	static
+usbc_phy.c:460:6:USBC_Phy_Standby_Recover	0	static

@@ -1,0 +1,1 @@
+cmd_net/built-in.o :=  /home/bill/PERFORCE/H136_SDK/out/toolchain/riscv64-linux-x86_64-20200528/bin/riscv64-unknown-linux-gnu-ld.bfd   -m elf64lriscv   -r -o net/built-in.o net/checksum.o net/arp.o net/eth_legacy.o net/eth_common.o net/net.o 

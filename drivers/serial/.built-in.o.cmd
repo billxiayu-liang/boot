@@ -1,0 +1,1 @@
+cmd_drivers/serial/built-in.o :=  /home/bill/PERFORCE/H136_SDK/out/toolchain/riscv64-linux-x86_64-20200528/bin/riscv64-unknown-linux-gnu-ld.bfd   -m elf64lriscv   -r -o drivers/serial/built-in.o drivers/serial/serial.o drivers/serial/serial_ns16550.o drivers/serial/serial_sunxi.o drivers/serial/ns16550.o 

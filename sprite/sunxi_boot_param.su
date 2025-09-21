@@ -1,0 +1,12 @@
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+sunxi_boot_param.c:22:27:sunxi_bootparam_get_buf_in_relocate_f	0	static
+sunxi_boot_param.c:33:5:sunxi_bootparam_check_magic	16	static
+sunxi_boot_param.c:67:6:sunxi_bootparam_set_boot0_checksum	0	static
+sunxi_boot_param.c:73:5:sunxi_bootparam_format	16	static
+sunxi_boot_param.c:97:5:sunxi_bootparam_down	16	static

@@ -1,0 +1,1 @@
+cmd_drivers/video/sunxi/disp2/built-in.o :=  /home/bill/PERFORCE/H136_SDK/out/toolchain/riscv64-linux-x86_64-20200528/bin/riscv64-unknown-linux-gnu-ld.bfd   -m elf64lriscv   -r -o drivers/video/sunxi/disp2/built-in.o drivers/video/sunxi/disp2/disp/built-in.o 

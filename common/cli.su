@@ -1,0 +1,15 @@
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+cli.c:28:5:run_command	16	static
+cli.c:55:5:run_command_repeatable	0	static
+cli.c:73:5:run_command_list	48	static
+cli.c:121:5:do_run	48	static
+cli.c:145:6:cli_process_fdt	16	static
+cli.c:172:6:cli_secure_boot_cmd	32	static
+cli.c:214:6:cli_loop	0	static
+cli.c:227:6:cli_init	0	static

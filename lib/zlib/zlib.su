@@ -1,0 +1,17 @@
+zutil.c:56:8:zcalloc	0	static
+zutil.c:64:7:zcfree	0	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+inffast.c:69:6:inflate_fast	144	static
+inftrees.c:32:5:inflate_table	192	static
+inflate.c:8:13:inflateReset	0	static
+inflate.c:33:13:inflateInit2_	32	static
+inflate.c:73:13:inflateInit_	0	static
+inflate.c:929:13:inflateEnd	16	static
+adler32.c:57:15:adler32	96	static
+inflate.c:328:13:inflate	192	static

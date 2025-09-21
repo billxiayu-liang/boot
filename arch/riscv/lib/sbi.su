@@ -1,0 +1,14 @@
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+sbi.c:17:15:sbi_ecall	0	static
+sbi.c:97:6:sbi_set_timer	0	static
+sbi.c:114:6:sbi_send_ipi	0	static
+sbi.c:126:6:sbi_remote_fence_i	0	static
+sbi.c:141:6:sbi_remote_sfence_vma	0	static
+sbi.c:160:6:sbi_remote_sfence_vma_asid	0	static
+sbi.c:176:5:sbi_probe_extension	16	static

@@ -1,0 +1,14 @@
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+rtc.c:22:6:rtc_write_data	0	static
+rtc.c:27:5:rtc_read_data	0	static
+rtc.c:32:6:rtc_set_fel_flag	16	static
+rtc.c:46:5:rtc_probe_fel_flag	16	static
+rtc.c:51:6:rtc_clear_fel_flag	16	static
+rtc.c:59:5:rtc_set_bootmode_flag	16	static
+rtc.c:69:5:rtc_get_bootmode_flag	0	static

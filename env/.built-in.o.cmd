@@ -1,0 +1,1 @@
+cmd_env/built-in.o :=  /home/bill/PERFORCE/H136_SDK/out/toolchain/riscv64-linux-x86_64-20200528/bin/riscv64-unknown-linux-gnu-ld.bfd   -m elf64lriscv   -r -o env/built-in.o env/common.o env/env.o env/attr.o env/callback.o env/flags.o env/sunxi_flash.o 

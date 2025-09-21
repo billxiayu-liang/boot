@@ -1,0 +1,1 @@
+cmd_drivers/clk/built-in.o :=  /home/bill/PERFORCE/H136_SDK/out/toolchain/riscv64-linux-x86_64-20200528/bin/riscv64-unknown-linux-gnu-ld.bfd   -m elf64lriscv   -r -o drivers/clk/built-in.o drivers/clk/tegra/built-in.o drivers/clk/sunxi/built-in.o 

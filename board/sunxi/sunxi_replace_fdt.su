@@ -1,0 +1,10 @@
+sunxi_replace_fdt.c:315:5:do_set_working_fdt	32	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+sunxi_replace_fdt.c:274:5:sunxi_get_dtb	176	static
+sunxi_replace_fdt.c:306:5:sunxi_replace_fdt_v2	48	static

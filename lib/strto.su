@@ -1,0 +1,16 @@
+strto.c:18:20:_parse_integer_fixup_radix	0	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+strto.c:34:15:simple_strtoul	32	static
+strto.c:54:5:strict_strtoul	64	static
+strto.c:78:6:simple_strtol	16	static
+strto.c:86:15:ustrtoul	16	static
+strto.c:133:20:simple_strtoull	32	static
+strto.c:109:20:ustrtoull	16	static
+strto.c:152:6:trailing_strtoln	16	static
+strto.c:168:6:trailing_strtol	0	static

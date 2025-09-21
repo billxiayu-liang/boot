@@ -1,0 +1,17 @@
+default_panel.c:128:13:LCD_panel_init	0	static
+default_panel.c:139:12:LCD_user_defined_func	0	static
+default_panel.c:94:12:LCD_close_flow	16	static
+default_panel.c:110:13:LCD_power_off	16	static
+default_panel.c:122:13:LCD_bl_close	16	static
+default_panel.c:84:12:LCD_open_flow	16	static
+default_panel.c:116:13:LCD_bl_open	16	static
+default_panel.c:104:13:LCD_power_on	16	static
+default_panel.c:27:13:LCD_cfg_panel_info	176	static
+default_panel.c:133:13:LCD_panel_exit	0	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static

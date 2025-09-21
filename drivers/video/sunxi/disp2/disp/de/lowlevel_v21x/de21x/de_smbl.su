@@ -1,0 +1,15 @@
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+de_smbl.c:559:5:de_smbl_update_regs	0	static
+de_smbl.c:564:5:de_smbl_tasklet	0	static
+de_smbl.c:569:5:de_smbl_apply	0	static
+de_smbl.c:574:5:de_smbl_sync	0	static
+de_smbl.c:579:5:de_smbl_init	0	static
+de_smbl.c:584:5:de_smbl_get_reg_blocks	0	static
+de_smbl.c:592:5:de_smbl_get_status	0	static
+de_smbl.c:597:5:de_smbl_enable_ahb_read	0	static

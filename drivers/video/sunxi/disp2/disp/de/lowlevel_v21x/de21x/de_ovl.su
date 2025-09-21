@@ -1,0 +1,17 @@
+de_ovl.c:97:13:ovl_set_block_dirty	0	static
+de_ovl.c:114:12:de_ovl_convert_fmt	0	static
+de_ovl.c:103:13:ovl_set_rcq_head_dirty	0	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+de_ovl.c:79:6:de_ovl_flush_layer_address	0	static
+de_ovl.c:551:5:de_ovl_apply_lay	160	static
+de_ovl.c:564:5:de_ovl_disable_lay	16	static
+de_ovl.c:586:5:de_ovl_disable	64	static
+de_ovl.c:615:5:de_ovl_init	144	static
+de_ovl.c:724:5:de_ovl_exit	32	static
+de_ovl.c:741:5:de_ovl_get_reg_blocks	96	static

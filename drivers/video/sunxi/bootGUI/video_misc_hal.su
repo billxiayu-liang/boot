@@ -1,0 +1,17 @@
+video_misc_hal.c:55:12:fdt_iova_add	64	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+video_misc_hal.c:28:5:hal_reserve_logo_mem	0	static
+video_misc_hal.c:33:5:get_disp_fdt_node	0	static
+video_misc_hal.c:45:6:disp_getprop_by_name	32	static
+video_misc_hal.c:70:5:hal_add_kernel_iova_premap	48	static
+video_misc_hal.c:86:5:hal_save_int_to_kernel	48	static
+video_misc_hal.c:102:5:hal_save_string_to_kernel	64	static
+video_misc_hal.c:121:5:hal_get_disp_device_config	0	static
+video_misc_hal.c:151:5:hal_save_disp_device_config_to_kernel	128	static
+video_misc_hal.c:202:5:hal_fat_fsload	160	static

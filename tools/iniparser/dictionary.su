@@ -1,0 +1,14 @@
+dictionary.c:39:14:xstrdup	32	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+dictionary.c:114:10:dictionary_hash	16	static
+dictionary.c:147:13:dictionary_new	32	static
+dictionary.c:176:6:dictionary_del	32	static
+dictionary.c:211:13:dictionary_get	64	static
+dictionary.c:258:5:dictionary_set	80	static
+dictionary.c:320:6:dictionary_unset	64	static

@@ -1,0 +1,17 @@
+usb_dma_control.c:47:12:__usb_index_check	16	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+usb_dma_control.c:78:5:usb_dma_init	0	static
+usb_dma_control.c:100:6:usb_dma_request	0	static
+usb_dma_control.c:131:5:usb_dma_release	16	static
+usb_dma_control.c:165:5:usb_dma_setting	32	static
+usb_dma_control.c:193:5:usb_dma_set_pktlen	32	static
+usb_dma_control.c:221:5:usb_dma_start	32	static
+usb_dma_control.c:249:5:usb_dma_stop	32	static
+usb_dma_control.c:277:5:usb_dma_int_query	0	static
+usb_dma_control.c:297:5:usb_dma_int_clear	0	static

@@ -1,0 +1,16 @@
+sprite_secure_object.c:273:12:clear_secure_store.part.1	48	static
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+sprite_secure_object.c:128:5:sunxi_secure_object_read	4176	static
+sprite_secure_object.c:295:12:sunxi_secure_object_list	4304	static
+sprite_secure_object.c:382:12:cmd_secure_object	48	static
+sprite_secure_object.c:146:5:sunxi_secure_object_set	48	static
+sprite_secure_object.c:156:5:sunxi_secure_object_write	4160	static
+sprite_secure_object.c:429:5:sunxi_secure_object_build	128	static
+sprite_secure_object.c:471:5:sunxi_secure_object_down	4160	static
+sprite_secure_object.c:502:5:sunxi_secure_object_up	4176	static

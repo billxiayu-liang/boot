@@ -1,0 +1,11 @@
+system.h:21:28:local_irq_save	0	static
+system.h:29:28:local_irq_enable	0	static
+system.h:37:28:local_irq_disable	0	static
+system.h:45:28:__stf	0	static
+system.h:53:28:__clf	0	static
+system.h:61:28:local_save_flags	0	static
+system.h:69:28:local_irq_restore	0	static
+sunxi_hdcp_key.c:62:5:sunxi_deal_hdcp_key	960	static
+sunxi_hdcp_key.c:235:5:sunxi_hdcp_tx	16	static
+sunxi_hdcp_key.c:131:5:sunxi_hdcp_key_post_install_for_riscv	4128	static
+sunxi_hdcp_key.c:168:5:sunxi_hdcp_key_post_install	16	static
